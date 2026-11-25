@@ -346,7 +346,7 @@ export const divisions: Division[] = [
         description: "Vecta is a modular device with a 1.32-inch round AMOLED screen. Install the modules you want wirelessly from the phone app: clock, notifications, music control, weather, a focus timer, a breathing guide, mini games and more. Mount it on the handlebars for navigation, or use it in the car as an OBD-II gauge.",
         status: "building",
         tags: ["ESP32-S3", "AMOLED", "Modular"],
-        image: "/apps/vecta.png",
+        image: "/apps/vecta.webp",
         featured: true,
         media: [
           { src: "/media/vecta/01.webp", alt: "Vecta on three screens: directions, clock and weather", wide: true },
@@ -376,7 +376,7 @@ export const about: About = {
   facts: [
     { label: "Founded", value: "2026" },
     { label: "Location", value: "Türkiye" },
-    { label: "Team", value: "7 people" },
+    { label: "Team", value: "5 people" },
     { label: "Divisions", value: "3" },
   ],
   principles: [
@@ -411,7 +411,7 @@ export const about: About = {
     },
   ],
   /** No roles: in a studio this size everyone does several jobs. */
-  team: ["Vural Bilgin", "Oğulcan Bozkurt", "Arda Özan", "İrem Bozkurt", "Selinay Kıyak", "Eylül Dardoğan", "Zeynep Saygı"],
+  team: ["Vural Bilgin", "Oğulcan Bozkurt", "İrem Bozkurt", "Selinay Kıyak", "Zeynep Saygı"],
 };
 
 export const careers: Careers = {

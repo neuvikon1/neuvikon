@@ -345,7 +345,7 @@ export const divisions: Division[] = [
         description: "Vecta, 1,32 inç yuvarlak AMOLED ekranlı modüler bir cihaz. Telefondaki uygulamadan istediğin modülleri kablosuz yüklersin: saat, bildirimler, müzik kontrolü, hava durumu, odak sayacı, nefes rehberi, mini oyunlar ve daha fazlası. Gidona takınca navigasyon, arabada OBD-II ile araç göstergesi olur.",
         status: "building",
         tags: ["ESP32-S3", "AMOLED", "Modüler"],
-        image: "/apps/vecta.png",
+        image: "/apps/vecta.webp",
         featured: true,
         media: [
           { src: "/media/vecta/01.webp", alt: "Vecta üç ekranda: yol tarifi, saat ve hava durumu", wide: true },
@@ -374,7 +374,7 @@ export const about: About = {
   facts: [
     { label: "Kuruluş", value: "2026" },
     { label: "Konum", value: "Türkiye" },
-    { label: "Ekip", value: "7 kişi" },
+    { label: "Ekip", value: "5 kişi" },
     { label: "Bölüm", value: "3" },
   ],
   principles: [
@@ -408,7 +408,7 @@ export const about: About = {
         "bırakılan erişilebilirlik hiç gelmiyor.",
     },
   ],
-  team: ["Vural Bilgin", "Oğulcan Bozkurt", "Arda Özan", "İrem Bozkurt", "Selinay Kıyak", "Eylül Dardoğan", "Zeynep Saygı"],
+  team: ["Vural Bilgin", "Oğulcan Bozkurt", "İrem Bozkurt", "Selinay Kıyak", "Zeynep Saygı"],
 };
 
 export const careers: Careers = {
