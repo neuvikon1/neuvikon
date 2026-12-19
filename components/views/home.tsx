@@ -3,6 +3,7 @@ import { ContactSection } from "@/components/sections/contact";
 import { DivisionPreview } from "@/components/sections/division";
 import { Hero } from "@/components/sections/hero";
 import { StudioSection } from "@/components/sections/studio";
+import { Snowfall } from "@/components/seasonal/snowfall";
 import { getContent } from "@/lib/content";
 import { type Locale } from "@/lib/i18n";
 
@@ -15,6 +16,8 @@ export function HomeView({ locale }: { locale: Locale }) {
 
   return (
     <>
+      {/* Seasonal: out again with the Christmas revert. */}
+      <Snowfall />
       <Hero locale={locale} />
 
       {/* The hero's button lands here. */}
