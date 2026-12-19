@@ -178,3 +178,21 @@ public/
   sunulabildiği için (`NEXT_PUBLIC_BASE_PATH`) aksi halde 404 olur.
 - Bu Next.js sürümü eğitim verilerindekinden farklı olabilir; ayrıntı için
   `AGENTS.md`.
+
+## Mevsimsel tema
+
+Yılbaşı gibi geçici temalar ana koda karışmasın diye hep aynı düzenle gelir:
+
+- Kod yalnızca `components/seasonal/` ve `lib/seasonal.ts` içinde durur; sayfaya
+  tek satırla bağlanır (Noel için `components/views/home.tsx` içindeki `<Snowfall />`).
+- Tema `seasonal/<ad>` dalında yazılır, PR ile `main`'e birleşir ve böylece yayına çıkar.
+  Birleşmeden önceki `main`, `pre-<ad>` etiketiyle işaretlenir.
+- Kaldırmak için birleşme commit'i geri alınır
+  (`git revert -m 1 <merge>`, `seasonal/<ad>-kaldir` dalında PR) ve tema
+  `main`'den çıkar. Arada eklenen başka işler yerinde kalır.
+- `lib/seasonal.ts` içindeki tarih aralığı güvenlik ağıdır: geri alma
+  gecikse bile tema aralığın dışında ziyaretçinin tarayıcısında hiç çizilmez.
+  Adrese `?kar=1` / `?kar=0` eklemek temayı tarihten bağımsız açar/kapatır.
+
+**Noel 2026:** kar ana sayfada 15 Aralık 2026 – 7 Ocak 2027 arasında yağar;
+kartların ve butonların üstünde birikir.
